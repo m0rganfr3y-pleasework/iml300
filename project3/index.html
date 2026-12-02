@@ -1,14 +1,21 @@
 <!DOCTYPE html>
 <html lang=english>
 <head>
-<title></title>
+<title>Queer Joy Compendium</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Limelight&display=swap" rel="stylesheet">
 <style>
+  
     body{
     background-image: url('assets/recordpile.jpg');
     background-repeat: no-repeat;
     background-attachment: fixed;
     background-size: cover;
+   font-family: malven;
+    
 }
+  
     .albums{
          display: flex;
          justify-content: center;
@@ -16,15 +23,26 @@
          padding: 100px 0px 75px 0px;
          position: relative
     }
-    .left{
-        
+    .right{
+         display: flex;
+         justify-content: right;
+         align-items: right;
+         position: absolute;
+         left: 100%;
     }
+  
     .titles{
          display: flex;
          justify-content: center;
          text-align: center;
-         padding-top: 20px;
-         font-size: 50px;
+         padding-top: 30px;
+         font-size: 55px;
+         -webkit-text-fill-color: rgb(171, 171, 254);
+         -webkit-text-stroke-color: #111;
+         -webkit-text-stroke: 3px;
+         paint-order: stroke;
+         font-family: "Limelight", sans-serif;
+         
     }
     .records{
           display: flex;
@@ -44,27 +62,63 @@
          top:18%;
          /*left:45%;*/
          animation: move 0.5s forwards;
-        
     }
   
+    .sidebar {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  /*left: 0;*/
+  background-color: #111;
+  overflow-x: hidden;
+  transition: 0.5s;
+  padding-top: 20px;
+
+  justify-content: right;
+  align-items: right;
+  right: 0 px;
+  
+}
+
+.sidebar a {
+  padding: 8px 20px 8px 32px;
+  text-decoration: none;
+  font-size: 25px;
+  color: #818181;
+  display: block;
+  transition: 0.3s;
+  justify-content: right;
+         align-items: right;
+text-align: end;
+}
+    #button{
+         background-color: transparent;
+  border: none;
+  cursor: pointer;
+          position: absolute;
+    right: 10px;
+         z-index: 1;
+    top: 10px;
+    }
+  #mySidebar{
+     position: fixed;
+     top: 0;
+     right: 0;
+  }
+.sidebar a:hover {
+  color: #f1f1f1;
+}
     #record1{}
     #album1{}
+    .mv{}
   @keyframes move {
   0% {
     transform: translateX(0px);
   }
   
   100% {
-     transform: translateX(150px);
-  }
-}
-  
-    @keyframes unmove {
-  100% {
-    transform: translateX(0px);
-  }
-  
-  0% {
      transform: translateX(150px);
   }
 }
@@ -75,19 +129,31 @@
 <body>
 <script src=“https://ajax.googleapis.com/ajax/libs/jquery/2.2.2/jquery.min.js”></script>
 <script type=“text/javascript” src=“project3.js”></script>
-    <p class = titles> TITLE</p>
+    <button onclick="openNav()" id = button ><img src = "assets/record.png" width = 70 px  ></button>  
+    <p class = titles> The Queer Joy Compendium</p>
+    <div id="mySidebar" class="sidebar">
+  <a href="javascript:void(0)" onclick="closeNav()">×</a>
+  <a href="about.html">About</a>
+  <a href="firebase-text-input/index.html">Suggest</a>
+  <a href="iml300/index.html">Portfolio</a>
+        
+</div>
+
+  
    <div class = albums>
     <p>
-       <a href="https://www.youtube.com/watch?v=KCSFhIA8ZIg&list=OLAK5uy_n1CSbFCuuYKHAEPY83p4F1KH6Isf0DHho">
+       <a href="album1.html">
         <img src = "assets/zittystardust.jpg" width = 400 id = album1>
        <img src = "assets/record.png" width = 400 px id = record1 class = records>
         </a>
         
     </p>
+       
     </div>
+
     <div class = albums>
     <p>
-        <a href="https://www.youtube.com/watch?v=m-9eOlsaEgo">
+        <a href="album2.html">
         <img src = "assets/record2.png" width = 400 px id = record2 class = records>
         <img src = "assets/desert.jpg" width = 400 px id = album2>
       </a>
@@ -95,13 +161,23 @@
     </div>
     <div class = albums>
     <p>
+        <a href="album3.html">
         <img src = "assets/record3.png" width = 400 px id = record3 class = records>
-        <img src = "assets/blank.png" width = 400 px id = album3>
-        
+        <img src = "assets/sunbeams.jpg" width = 400 px id = album3>
+      </a>
     </p>
     </div>
 <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <script>
+        function openNav() {
+  document.getElementById("mySidebar").style.width = "250px";
+  document.getElementById("main").style.marginLeft = "250px";
+}
+
+function closeNav() {
+  document.getElementById("mySidebar").style.width = "0";
+  document.getElementById("main").style.marginLeft= "0";
+}
 $("#album1").hover(
   function () {
     $('#record1').addClass('recordsmoved');

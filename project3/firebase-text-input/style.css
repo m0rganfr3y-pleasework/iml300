@@ -1,5 +1,5 @@
 body {
-  background-color: #d2e9d2;
+  background-color: rgb(248, 241, 255);
 
 }
 
@@ -22,7 +22,7 @@ body {
 input {
   height: 135px;
   /*border:none;*/
-  border: 1px solid #196020;
+  border: 1px solid #5a266e;
   border-radius: 15px;
   background-color: transparent;
   padding: 5px 10px 5px 10px;
@@ -46,12 +46,12 @@ input {
   margin:0.2em;
   padding: 1em;
   border-radius: 15px;
-  box-shadow: 0 5 50px #fff;
+  box-shadow: 0 5 50px #ffffff;
   
   /*   border: 1px solid white; */
 }
 input::placeholder{
   font-size: 125px;
-  -webkit-text-fill-color: rgb(134, 195, 140);
+  -webkit-text-fill-color: rgb(181, 161, 192);
   font-family: 'Times New Roman'
 }

@@ -1,3 +1,32 @@
-body{
-    background-image: url('recordpile.jpg');
+
+
+
+
+
+canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
 }
+
+/*
+.album1-container {
+width: 400px;
+    height:400px;
+    overflow: hidden;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+*/
+
+/*
+.album1-container iframe {
+    
+    width:400;
+    height:400;
+    border:none;
+}*/
