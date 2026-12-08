@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Legs</title>
+        <link rel="stylesheet" href="style.css">
+       <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Snowburst+One&display=swap" rel="stylesheet">
+        <style>
+        .lungs{
+         position:absolute;
+         -webkit-text-fill-color: #5b0000;
+         font-size: 70px;
+         left: 0;
+         width: 100%;
+         top: 50px;
+         font-family: "Snowburst One", system-ui;
+         font-style: normal;
+         
+         -webkit-text-stroke: 1px #bb4343
+            }
+        @keyframes shake {
+	0%,
+	100% {
+		transform: translateX(0);
+	}
+
+	10%,
+	30%,
+	50%,
+	70% {
+		transform: translateX(-2px);
+	}
+
+	20%,
+	40%,
+	60% {
+		transform: translateX(2px);
+	}
+
+	80% {
+		transform: translateX(1px);
+	}
+
+	90% {
+		transform: translateX(-1px);
+	}
+}
+            #shake{
+                animation: shake 2s ease 0s infinite normal forwards;
+            }
+        </style>
+    </head>
+    <body>
+    <div class = "fullbody">
+    <img src="assets/hand.jpg" id = "shake" width=600 px > 
+    <details class = "lungs">
+     <summary>My hands hurt.</summary>
+        <details>
+            <summary>No part of me is safe.</summary>
+            <details>
+            <summary>There's so much you never know can hurt.</summary>
+                (Until it does.)
+                </details>
+        </details>
+        
+    </details>
+        <a href="bones.html"><p class = "back">return</p></a>
+</div>
+    </body>
+</html>

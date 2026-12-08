@@ -6,8 +6,11 @@
         <link rel="stylesheet" href="style.css">
         <style>
             .bonestext{
-               -webkit-text-fill-color:black;
-                font-size: 40 px;
+               -webkit-text-fill-color:#ffffff;
+                font-size: 25px;
+                 -webkit-text-stroke-color: #000000;
+                 -webkit-text-stroke: 4px;
+                 paint-order: stroke;
             }
         #spine {
              position: absolute;
@@ -15,12 +18,19 @@
              top: 30%;
              left: 55%;
             } 
+              #wrist {
+             position: absolute;
+             /*right:30vw;*/
+             top: 50%;
+             left: 40%;
+            } 
         </style>
     </head>
     <body>
     <div class = fullbody>
         <img src="assets/anat2.png" width = 600px >  
        <a href="spine.html"><p id = "spine" class = "bonestext" > 1. </p></a>
+        <a href="hand.html"><p id = "wrist" class = "bonestext" > 2. </p></a>
        <!--
        <a href="sorry.html"><p id = "lungs" class = "bonestext"> 2. </p></a>
        <a href="sorry.html"><p id = "muscles" class = "bonestext"> 3. </p></a>

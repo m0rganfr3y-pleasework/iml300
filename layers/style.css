@@ -10,6 +10,9 @@ body {
   text-align: center;    
   width: 100%
 }
+a, a:visited, a:hover, a:active {
+  color: inherit;
+}
 /*
 .fullbody{
   
@@ -31,7 +34,7 @@ p{
    top:95%;
    right:5%;
    font-size: 20 px;
-   -webkit-text-fill-color: aliceblue;
+   -webkit-text-fill-color: #ffffff;
    position: absolute;
    text-align-last: end;
 }
@@ -39,7 +42,7 @@ p{
    top:95%;
    left:5%;
    font-size: 20 px;
-   -webkit-text-fill-color: aliceblue;
+   -webkit-text-fill-color: #ffffff;
    position: absolute;
 }
 
