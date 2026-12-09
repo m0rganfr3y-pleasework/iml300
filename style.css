@@ -27,7 +27,7 @@ h1{
 
 .p1{
   position: absolute;
-  right: -200px;
+  right: -180px;
   top: 490px;
   transform: rotate(80deg);
   
@@ -72,8 +72,8 @@ h1{
 
 #journal{
    position: absolute;
-  left: 20px;
-  top: 1100px;
+  left: 50px;
+  top: 1000px;
   transform: rotate(-110deg)
 }
 
