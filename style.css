@@ -15,7 +15,7 @@ h1{
 }
 .p3{
   position: absolute;
-  right: -150px;
+  right: 0px;
   top: -200px;
   transform: rotate(20deg);
 }
